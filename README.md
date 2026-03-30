@@ -12,13 +12,6 @@ This document is a full technical report aligned with the Problem Statement (PS)
 - Evaluation metrics
 - Data links and implementation evidence
 
----
-## 0. Team Overview
-1. [Aryan Sisodiya](https://github.com/InfinityxR9)
-2. [Daksh Rathi](https://github.com/dakshrathi-india)
-3. [Farhan Alam](https://github.com/frozen-afk)
-4. [Mannat Kathuria](https://github.com/mannatkathuria)
-
 ## 1. Problem Statement Interpretation
 
 ### 1.1 Core objective
@@ -510,6 +503,4 @@ Team DOMINATORS implementation satisfies all core PS deliverables and all reques
 This README is the canonical technical report for project evaluation, engineering handoff, and future extension.
 
 ---
-<h1 style='text-align:center;'>
-Created with ❤️ By <b>The DOMINATORS</b>
-</h1>
+
